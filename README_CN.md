@@ -1,6 +1,17 @@
+<div align="center">
+
 # ESP32-S3 智能相机
 
 [English](README.md) | **简体中文**
+
+[![MCU](https://img.shields.io/badge/MCU-ESP32--S3%20N16R8-E7352C?logo=espressif&logoColor=white)](https://www.espressif.com)
+[![Camera](https://img.shields.io/badge/Camera-OV2640-0EA5E9)]()
+[![Display](https://img.shields.io/badge/Display-ST7735S%20128%C3%97128-6366F1)]()
+[![Storage](https://img.shields.io/badge/Storage-microSD-64748B)]()
+[![OTA](https://img.shields.io/badge/OTA-supported-success)]()
+[![License](https://img.shields.io/badge/license-MIT-success)](./LICENSE)
+
+</div>
 
 基于 ESP32-S3（N16R8）的完整智能相机：OV2640 摄像头、1.44 寸 ST7735S TFT 取景器、
 摇杆菜单、microSD 存储、WiFi 网页控制台、机内 AVI 录像、照片上传与 OTA 升级。
