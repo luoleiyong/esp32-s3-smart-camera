@@ -1,6 +1,17 @@
+<div align="center">
+
 # ESP32-S3 Smart Camera
 
 **English** | [简体中文](README_CN.md)
+
+[![MCU](https://img.shields.io/badge/MCU-ESP32--S3%20N16R8-E7352C?logo=espressif&logoColor=white)](https://www.espressif.com)
+[![Camera](https://img.shields.io/badge/Camera-OV2640-0EA5E9)]()
+[![Display](https://img.shields.io/badge/Display-ST7735S%20128%C3%97128-6366F1)]()
+[![Storage](https://img.shields.io/badge/Storage-microSD-64748B)]()
+[![OTA](https://img.shields.io/badge/OTA-supported-success)]()
+[![License](https://img.shields.io/badge/license-MIT-success)](./LICENSE)
+
+</div>
 
 A complete, self-contained smart camera built on the ESP32-S3 (N16R8): OV2640 camera,
 1.44" ST7735S TFT viewfinder, joystick menu, microSD storage, WiFi web dashboard,
